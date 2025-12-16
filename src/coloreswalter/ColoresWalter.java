@@ -10,11 +10,11 @@ public class ColoresWalter {
             
             String color1, color2, color3;
             
-            color1 = "AZUL";
+            color1 = "VIOLETA";
             
             color2 = "ROJO";
             
-            color3 = "VERDE";
+            color3 = "CELESTE";
             
             System.out.printf("%s es mi primer color favorito\n", color1);
             
